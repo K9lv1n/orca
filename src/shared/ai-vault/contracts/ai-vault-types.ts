@@ -93,7 +93,7 @@ export const AI_VAULT_AGENT_LABELS = {
   muse: 'Muse',
   jcode: 'Jcode',
   kiro: 'Kiro',
-  dsh: 'DeepSeek Harness'
+  dsh: 'Jarvis'
 } as const satisfies Record<AiVaultAgent, string>
 
 export type AiVaultSessionPreviewMessage = {

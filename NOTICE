@@ -1,0 +1,4 @@
+This is a personal fork of Orca (https://github.com/stablyai/orca), used under
+the MIT License in LICENSE. The fork renames the DeepSeek Harness agent to
+"Jarvis" in the app's labels and gives it its own icon. All other code is
+Orca's.

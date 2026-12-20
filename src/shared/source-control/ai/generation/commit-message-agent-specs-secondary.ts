@@ -144,7 +144,7 @@ export function buildSecondaryCommitMessageAgentSpecs({
       id: 'dsh',
       modelFlag: [],
       effortFlag: [],
-      label: 'DeepSeek Harness',
+      label: 'Jarvis',
       binary: 'dsh',
       // DSH headless runs one persisted session, prints and exits. Use stdin to hide diffs from process listings and avoid argv limits. 0.1.5-rc.1 requires explicit - even with piped stdin.
       promptDelivery: 'stdin',

@@ -125,7 +125,7 @@ function computeAgentLabel(title: string): string | null {
   }
   // Why before Gemini: see isDshTerminalTitle — the two share the `✦` glyph.
   if (isDshTerminalTitle(title)) {
-    return 'DeepSeek Harness'
+    return 'Jarvis'
   }
   if (isQoderTerminalTitle(title)) {
     return title.includes('Qoder CLI CN') ? 'Qoder CLI CN' : 'Qoder CLI'
@@ -207,6 +207,7 @@ export const getAgentLabel: (title: string) => string | null =
   memoizeTitleClassification(computeAgentLabel)
 
 const TITLE_LABEL_TO_AGENT: Partial<Record<string, TerminalAgent>> = {
+  Jarvis: 'dsh',
   'DeepSeek Harness': 'dsh',
   'Claude Code': 'claude',
   OpenClaude: 'openclaude',
